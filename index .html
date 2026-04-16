@@ -1,0 +1,257 @@
+<！doctype html>
+<超文本标记语言 朗="zh-CN">
+<头>
+    <元 字符集="UTF-8">
+    <元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
+    <标题>精致发卡 · 饰品小店</标题>
+    <脚本 src="https://cdn.tailwindcss.com"></脚本>
+    <链接 href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="样式表">
+    <脚本>
+        顺风.配置={
+            主题: {
+                延伸: {
+                    颜色: {
+                        主要的: '#f8a5c2',
+                        次要的: '#f5a6b0',
+                        中立的: '#f9f4f5',
+                        黑暗的: '#4a4a4a'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '无衬线']
+                    }
+                }
+            }
+        }
+    </脚本>
+    <风格 类型="text/tailwindcss">
+@layer 实用程序{
+.card-shadow{
+box-shadow:010px20px rgba(0,0,0,0.05);
+            }
+.悬停标度{
+过渡：转换0.3s轻松；
+            }
+.悬停比例：悬停{
+变换：translateY(-5px)比例(1.02)；
+            }
+        }
+    </风格>
+</头>
+<身体 班级="bg-中性文本-深色">
+    <! -- 导航栏 -->
+    <页眉 班级="粘性上装-0bg-白/90背景-模糊-sm阴影-sm Z-50">
+        <div 班级="容器mx-auto px-4py-4柔性对齐-项目间-中心">
+            <一个 href="#" 班级="text-2xl字体-粗体文本-primary">发夹·饰品</一个>
+            
+            <! -- 桌面端导航 -->
+            <NAV 班级="隐藏md:flex间隙-8">
+                <一个 href="#" 班级="字体-媒体悬停：文本-主要过渡-颜色">首页</一个>
+                <一个 href="#个产品" 班级="字体-媒体悬停：文本-主要过渡-颜色">全部发卡</一个>
+                <一个 href="#关于" 班级="字体-媒体悬停：文本-主要过渡-颜色">关于我们</一个>
+                <一个 href="#联系人" 班级="字体-媒体悬停：文本-主要过渡-颜色">联系客服</一个>
+            </NAV>
+            
+            <! -- 购物车与菜单 -->
+            <div 班级="弹性项目-中心间隙-4">
+                <按钮 班级="相对p-2悬停：文本-主要过渡-颜色">
+                    <我 班级="fa fa-shopping-bag text-xl"></我>
+                    <跨度 班级="绝对-顶部-1-右侧-1W-4H-4bg-主要四舍五入-全文-白色文本-xs弹性项-居中对齐-居中">3</跨度>
+                </按钮>
+                <button class="md:hidden p-2 hover:text-primary">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 轮播banner -->
+    <section class="relative h-[500px] overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/30 to-secondary/20 flex items-center">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="max-w-xl space-y-4">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight">点亮你的<br>精致日常</h1>
+                    <p class="text-lg opacity-90">精选手工发卡，温柔点缀每一个美好瞬间</p>
+                    <button class="mt-4 px-8 py-3 bg-primary text-white rounded-full hover:bg-secondary transition-colors shadow-md">
+                        立即选购
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="absolute right-10 bottom-0 hidden md:block w-[400px] h-[450px]">
+            <img src="https://picsum.photos/seed/hairpin1/800/900" alt="发卡展示" class="w-full h-full object-cover rounded-t-3xl">
+        </div>
+    </section>
+
+    <!-- 分类标签 -->
+    <section class="py-12 container mx-auto px-4">
+        <div class="flex flex-wrap justify-center gap-4 mb-8">
+            <button class="px-6 py-2 bg-primary text-white rounded-full">全部款式</button>
+            <button class="px-6 py-2 bg-white rounded-full hover:bg-primary/10 transition-colors">珍珠系列</button>
+            <button class="px-6 py-2 bg-white rounded-full hover:bg-primary/10 transition-colors">布艺花朵</button>
+            <button class="px-6 py-2 bg-white rounded-full hover:bg-primary/10 transition-colors">简约金属</button>
+            <button class="px-6 py-2 bg-white rounded-full hover:bg-primary/10 transition-colors">可爱卡通</button>
+        </div>
+
+        <!-- 产品展示 -->
+        <h2 id="products" class="text-2xl font-bold text-center mb-8">热门发卡推荐</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            <!-- 产品1 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow hover-scale">
+                <div class="rounded-xl overflow-hidden h-64 mb-4">
+                    <img src="https://picsum.photos/seed/pin1/600/600" alt="珍珠发卡" class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-medium text-lg">优雅珍珠发卡</h3>
+                <div class="flex items-center gap-1 text-yellow-400 mt-1">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-o"></i>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-primary font-bold">¥29.9</span>
+                    <button class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                        <i class="fa fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 产品2 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow hover-scale">
+                <div class="rounded-xl overflow-hidden h-64 mb-4">
+                    <img src="https://picsum.photos/seed/pin2/600/600" alt="布艺花朵发卡" class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-medium text-lg">粉色布艺花朵</h3>
+                <div class="flex items-center gap-1 text-yellow-400 mt-1">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-primary font-bold">¥25.9</span>
+                    <button class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                        <i class="fa fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 产品3 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow hover-scale">
+                <div class="rounded-xl overflow-hidden h-64 mb-4">
+                    <img src="https://picsum.photos/seed/pin3/600/600" alt="金属简约发卡" class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-medium text-lg">银色几何发卡</h3>
+                <div class="flex items-center gap-1 text-yellow-400 mt-1">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-primary font-bold">¥32.9</span>
+                    <button class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                        <i class="fa fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 产品4 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow hover-scale">
+                <div class="rounded-xl overflow-hidden h-64 mb-4">
+                    <img src="https://picsum.photos/seed/pin4/600/600" alt="卡通蝴蝶结发卡" class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-medium text-lg">可爱蝴蝶结套装</h3>
+                <div class="flex items-center gap-1 text-yellow-400 mt-1">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-o"></i><i class="fa fa-star-o"></i>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <span class="text-primary font-bold">¥19.9</span>
+                    <button class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                        <i class="fa fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+                <img src="https://picsum.photos/seed/hairpinabout/800/600" alt="手工制作发卡" class="rounded-3xl shadow-lg w-full">
+            </div>
+            <div class="md:w-1/2 space-y-4">
+                <h2 class="text-3xl font-bold">关于我们的发卡</h2>
+                <p class="leading-relaxed opacity-90">每一款发卡都由设计师精心打造，选用优质材料，手工制作完成。我们专注于打造温柔、精致、百搭的发饰，让简单的发型也能瞬间提升气质。</p>
+                <ul class="space-y-2">
+                    <li class="flex items-center gap-2"><i class="fa fa-check text-primary"></i> 精选优质材质</li>
+                    <li 班级="flex items-center gap-2"><我 班级="fa fa-check text-primary"></我> 纯手工精心制作</li>
+                    <li 班级="flex items-center gap-2"><我 班级="fa fa-check text-primary"></我> 款式多样，适合各种场景</li>
+                    <li 班级="flex items-center gap-2"><我 班级="fa fa-check text-primary"></我> 高性价比，支持礼盒包装</li>
+                </ul>
+                <按钮 班级="mt-4 px-8 py-3 border-2 border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors">
+                    了解更多
+                </按钮>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section 班级="py-16 container mx-auto px-4">
+        <h2 班级="text-2xl font-bold text-center mb-12">买家真实评价</h2>
+        <div 班级="网格列-1md：网格列-3间隙-6">
+            <div 班级="bg-白色p-6圆形-2xl卡-阴影">
+                <div 班级="弹性项-中心间距-1文本-黄色-400 MB-4">
+                    <我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我>
+                </div>
+                <p 班级="斜体不透明度90">发卡质量超级好，包装也很精致，戴上特别温柔，朋友都说好看！</p>
+                <div 班级=MT-4"字体-媒体">— 小甜甜</div>
+            </div>
+            <div 班级="bg-白色p-6圆形-2xl卡-阴影">
+                <div 班级="弹性项-中心间距-1文本-黄色-400 MB-4">
+                    <我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star-half-o"></我>
+                </div>
+                <p 班级="斜体不透明度90">发货很快，款式和图片一模一样，珍珠很有光泽，非常满意。</p>
+                <div 班级=MT-4"字体-媒体">-李同学</div>
+            </div>
+            <div 班级="bg-白色p-6圆形-2xl卡-阴影">
+                <div 班级="弹性项-中心间距-1文本-黄色-400 MB-4">
+                    <我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我><我 班级="fa fa-star"></我>
+                </div>
+                <p 班级="斜体不透明度90">买了一套送闺蜜，她特别喜欢，颜值高又实用，性价比很高。</p>
+                <div 班级=MT-4"字体-媒体">— 喵喵</div>
+            </div>
+        </div>
+    </部分>
+
+<! -- 底部 -->
+    <页脚 班级="bg-深色文本-白色py-12">
+        <div 班级="container mx-auto px-4">
+            <div 班级="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 班级="text-xl font-bold mb-4">发夹·饰品</h3>
+                    <p 班级="opacity-70 leading-relaxed">专注精致发卡饰品，点亮你的日常美好。</p>
+                </div>
+                <div>
+                    <h4 班级="font-medium mb-4">快速链接</h4>
+                    <ul 班级="space-y-2 opacity-70">
+                        <li><一个 href="#" 班级="hover:text-primary transition-colors">首页</一个></li>
+                        <li><一个 href="#个产品" 班级="hover:text-primary transition-colors">产品中心</一个></li>
+                        <li><一个 href="#关于" 班级="hover:text-primary transition-colors">关于我们</一个></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 班级="font-medium mb-4">客户服务</h4>
+                    <ul 班级="space-y-2 opacity-70">
+                        <li><一个 href="#" 班级="hover:text-primary transition-colors">购物指南</一个></li>
+                        <li><一个 href="#" 班级="hover:text-primary transition-colors">退换政策</一个></li>
+                        <li><一个 href="#" 班级="hover:text-primary transition-colors">售后保障</一个></li>
+                    </ul>
+                </div>
+                <div id="contact">
+                    <h4 班级="font-medium mb-4">联系我们</h4>
+                    <ul 班级="space-y-2 opacity-70">
+                        <li 班级="flex items-center gap-2"><我 班级="fa fa-wechat"></我> HairPin2025</li>
+                        <li 班级="flex items-center gap-2"><我 班级="fa fa-envelope"></我> service@hairpin.com</li>
+                        <li 班级="flex items-center gap-2"><我 班级="fa fa-map-marker"></我> 精美饰品工作室</li>
+                    </ul>
+                </div>
+            </div>
+            <div 班级="border-t border-white/20 mt-10 pt-6 text-center opacity-60 text-sm">
+                © 2025 HairPin 精致发卡 版权所有
+            </div>
+        </div>
+    </页脚>
+</身体>
+                  </超文本标记语言>
